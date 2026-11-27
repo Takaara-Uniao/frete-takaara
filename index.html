@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI5NiAyMjggNDE2IDQxNiIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KPHRpdGxlPlRha2FhcmEgSG9ydGlmcnV0aTwvdGl0bGU+CjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIGN4PSI1MDguMiIgY3k9IjI4NC40IiByPSIzMDIuOCI+CjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0YwMzYyQiIvPjxzdG9wIG9mZnNldD0iMC4yOCIgc3RvcC1jb2xvcj0iI0Q1MkEyMCIvPjxzdG9wIG9mZnNldD0iMC42MiIgc3RvcC1jb2xvcj0iI0EzMUUxNSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhDMUExMiIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPgo8Y2lyY2xlIGN4PSI1MjkiIGN5PSI0MDkiIHI9IjE3MyIgZmlsbD0idXJsKCNnKSIvPgo8cGF0aCBkPSJNMzE0LjA5LDQ3OC4zNkMzMTUuMzUsNDc4LjE1IDMxNy42MSw0NzcuNzYgMzE5LjEyLDQ3Ny40OUMzMjAuNjQsNDc3LjIyIDMyMi4yOSw0NzcuMDAgMzIyLjc5LDQ3Ny4wMEMzMjMuMzAsNDc3LjAwIDMyNC44NSw0NzYuNzcgMzI2LjI1LDQ3Ni41MEMzMjcuNjUsNDc2LjIzIDMyOS42Nyw0NzYuMDAgMzMwLjc1LDQ3Ni4wMEMzMzEuODMsNDc2LjAwIDMzMy44NSw0NzUuNzcgMzM1LjI1LDQ3NS41MEMzMzYuNjUsNDc1LjIzIDMzOC4yMiw0NzUuMDAgMzM4Ljc1LDQ3NS4wMEMzMzkuMjgsNDc1LjAwIDM0MC44NSw0NzQuNzcgMzQyLjI1LDQ3NC41MEMzNDMuNjUsNDc0LjIzIDM0NS43MSw0NzQuMDAgMzQ2LjgzLDQ3NC4wMEMzNDcuOTYsNDczLjk5IDM0OS42Niw0NzMuODIgMzUwLjYyLDQ3My42MkMzNTEuNTksNDczLjQyIDM1My4zMCw0NzMuMTMgMzU0LjQzLDQ3Mi45OUMzNjIuNDQsNDcyLjAwIDM2OC4xNSw0NjcuODQgMzc5LjAxLDQ1NS4xMkMzODIuNzEsNDUwLjc5IDQwMS45MCw0MzEuNTggNDA0LjEyLDQyOS45OUM0MDQuOTUsNDI5LjQwIDQwNy44OCw0MjYuNzEgNDEwLjYyLDQyNC4wMEM0MTMuMzgsNDIxLjI5IDQxNi4zMCw0MTguNTkgNDE3LjEyLDQxNy45OUM0MTcuOTUsNDE3LjM5IDQxOS41Miw0MTYuMDUgNDIwLjYyLDQxNS4wMEM0MjEuNzMsNDEzLjk1IDQyMy4zMCw0MTIuNjAgNDI0LjEyLDQxMi4wMEM0MjQuOTUsNDExLjM5IDQyNi4zMCw0MTAuMjcgNDI3LjEyLDQwOS41MEM0MjcuOTUsNDA4LjczIDQyOS4zMCw0MDcuNjEgNDMwLjEyLDQwNy4wMEM0MzAuOTUsNDA2LjQwIDQzMi4yNCw0MDUuMzIgNDMzLjAwLDQwNC42MkM0MzMuNzYsNDAzLjkxIDQzNS4xNiw0MDIuNzMgNDM2LjEyLDQwMi4wMEM0MzcuMDksNDAxLjI4IDQzOC4yMSw0MDAuMzcgNDM4LjYyLDM5OS45OUM0MzkuMDQsMzk5LjYyIDQ0MS4wNiwzOTguMDUgNDQzLjEyLDM5Ni41MEM0NDUuMTksMzk0Ljk1IDQ0Ny4yMSwzOTMuMzggNDQ3LjYyLDM5My4wMEM0NDguNzQsMzkxLjk4IDQ1My4zNCwzODguNTMgNDU1LjYyLDM4Ny4wMUM0NTYuNzMsMzg2LjI3IDQ1OC4zMCwzODUuMTQgNDU5LjEyLDM4NC41MEM0NjEuMDEsMzgzLjAyIDQ4My40MywzNjguMDcgNDg2LjEyLDM2Ni40OUM0ODkuMTIsMzY0LjczIDQ5MS45NSwzNjMuMDQgNDkzLjYyLDM2MS45OUM0OTQuNDUsMzYxLjQ4IDQ5Ni41OSwzNjAuMzAgNDk4LjM4LDM1OS4zNkM1MDAuMTYsMzU4LjQzIDUwMi4xMiwzNTcuMzMgNTAyLjczLDM1Ni45MkM1MDQuMjcsMzU1Ljg3IDUyMy4yMSwzNDYuNDEgNTI1LjU3LDM0NS41MEM1MjYuNjUsMzQ1LjA5IDUyOC41MCwzNDQuMzEgNTI5LjcwLDM0My43N0M1MzIuMTYsMzQyLjY2IDUzNS45NSwzNDEuMDMgNTQwLjM4LDMzOS4yMEM1NDYuOTUsMzM2LjQ4IDU2OS40OSwzMjkuMTYgNTc2LjI1LDMyNy41NEM1ODcuODMsMzI0Ljc4IDU5MC40NSwzMjQuMjIgNTkyLjY4LDMyNC4wMEM1OTMuODksMzIzLjg5IDU5NS44MywzMjMuNjIgNTk3LjAwLDMyMy40MEM1OTguMTcsMzIzLjE5IDYwMC41MywzMjIuNzggNjAyLjI1LDMyMi41MEM2MDMuOTcsMzIyLjIxIDYwNi42MSwzMjEuNzYgNjA4LjEyLDMyMS40OUM2MDkuNjQsMzIxLjIyIDYxMS4yNywzMjEuMDAgNjExLjc1LDMyMS4wMEM2MTIuMjMsMzIxLjAwIDYxMy44NiwzMjAuNzggNjE1LjM4LDMyMC41MUM2MTYuODksMzIwLjI0IDYxOS41MywzMTkuNzkgNjIxLjI1LDMxOS41MEM2MjIuOTcsMzE5LjIxIDYyNS42MSwzMTguNzYgNjI3LjEyLDMxOC40OUM2MjguNjQsMzE4LjIyIDYzMC4zMywzMTguMDAgNjMwLjg4LDMxOC4wMEM2MzEuNDIsMzE3Ljk5IDYzMi44OSwzMTcuNzggNjM0LjEyLDMxNy41M0M2MzUuMzYsMzE3LjI3IDYzNi45MCwzMTYuOTggNjM3LjU0LDMxNi44OUM2NDEuOTksMzE2LjI2IDY0MC4wNSwzMTMuMDQgNjM0LjczLDMxMi4yM0M2MzMuNzEsMzEyLjA3IDYzMS43MSwzMTEuNzMgNjMwLjI5LDMxMS40N0M2MjguODYsMzExLjIxIDYyNy4wNCwzMTEuMDAgNjI2LjI0LDMxMS4wMEM2MjUuNDQsMzExLjAwIDYyMy42NSwzMTAuNzcgNjIyLjI1LDMxMC41MEM2MjAuNTgsMzEwLjE3IDYxOC43MCwzMTAuMDAgNjE2Ljc1LDMxMC4wMEM2MTQuODAsMzEwLjAwIDYxMi45MiwzMDkuODMgNjExLjI1LDMwOS41MEM2MDkuMDIsMzA5LjA2IDYwNy43MCwzMDkuMDAgNjAwLjI1LDMwOS4wMEM1OTIuODAsMzA5LjAwIDU5MS40OCwzMDguOTQgNTg5LjI1LDMwOC41MEM1ODYuODAsMzA4LjAyIDU4NS43MCwzMDguMDAgNTU3LjAwLDMwOC4wMEM1MjguMzAsMzA4LjAwIDUyNy4yMCwzMDguMDIgNTI0Ljc1LDMwOC41MEM1MjIuNTYsMzA4LjkzIDUyMS4yMCwzMDkuMDAgNTE0Ljc1LDMwOS4wMEM1MDguMzAsMzA5LjAwIDUwNi45NCwzMDkuMDcgNTA0Ljc1LDMwOS41MEM1MDMuMDgsMzA5LjgzIDUwMS4yMCwzMTAuMDAgNDk5LjI1LDMxMC4wMEM0OTcuMzAsMzEwLjAwIDQ5NS40MiwzMTAuMTcgNDkzLjc1LDMxMC41MEM0OTEuOTUsMzEwLjg1IDQ5MC4yMCwzMTEuMDAgNDg3Ljc1LDMxMS4wMEM0ODUuMzAsMzExLjAwIDQ4My41NSwzMTEuMTUgNDgxLjc1LDMxMS41MEM0ODAuMjYsMzExLjc5IDQ3OC4yMCwzMTIuMDAgNDc2Ljc1LDMxMi4wMEM0NzUuMzAsMzEyLjAwIDQ3My4yNCwzMTIuMjEgNDcxLjc1LDMxMi41MEM0NzAuMzUsMzEyLjc3IDQ2OC41NSwzMTMuMDAgNDY3Ljc1LDMxMy4wMEM0NjYuOTUsMzEzLjAwIDQ2NS4xNSwzMTMuMjMgNDYzLjc1LDMxMy41MEM0NjIuMzUsMzEzLjc3IDQ2MC41NSwzMTQuMDAgNDU5Ljc1LDMxNC4wMEM0NTguOTUsMzE0LjAwIDQ1Ny4xNSwzMTQuMjMgNDU1Ljc1LDMxNC41MEM0NTQuMzUsMzE0Ljc3IDQ1Mi43OCwzMTUuMDAgNDUyLjI1LDMxNS4wMEM0NTEuNzIsMzE1LjAwIDQ1MC4xNSwzMTUuMjMgNDQ4Ljc1LDMxNS41MEM0NDcuMzUsMzE1Ljc3IDQ0NS43OCwzMTYuMDAgNDQ1LjI1LDMxNi4wMEM0NDQuNzIsMzE2LjAwIDQ0My4xNSwzMTYuMjMgNDQxLjc1LDMxNi41MEM0NDAuMzUsMzE2Ljc3IDQzOC44MCwzMTcuMDAgNDM4LjI5LDMxNy4wMEM0MzcuNzksMzE3LjAwIDQzNS4wMSwzMTcuNDQgNDMyLjEyLDMxNy45OUM0MjkuMjQsMzE4LjU0IDQyNS40NywzMTkuMjIgNDIzLjc1LDMxOS41MEM0MjIuMDMsMzE5Ljc5IDQxOC4xNSwzMjAuNDcgNDE1LjEyLDMyMS4wMkM0MTIuMTAsMzIxLjU3IDQwOC4zMywzMjIuMjUgNDA2Ljc1LDMyMi41NEM0MDQuMDgsMzIzLjAxIDQwMC45MSwzMjMuNzAgMzkxLjM4LDMyNS44OUMzODkuMzEsMzI2LjM2IDM4NS42MCwzMjcuMTQgMzgzLjEzLDMyNy42M0MzODAuNjYsMzI4LjExIDM3Ny43OSwzMjguNzggMzc2Ljc0LDMyOS4xMUMzNzUuNjksMzI5LjQ0IDM3My44OSwzMjkuODQgMzcyLjczLDMzMC4wMEMzNzAuNTcsMzMwLjMwIDM1My43NiwzMzQuNDAgMzUxLjc1LDMzNS4xMkMzNTEuMTMsMzM1LjM1IDM0OC44MiwzMzUuOTcgMzQ2LjYyLDMzNi41MkMzNDQuNDMsMzM3LjA2IDM0MS43OCwzMzcuNzggMzQwLjc1LDMzOC4xMkMzMzkuNzIsMzM4LjQ2IDMzOC4xNCwzMzguOTEgMzM3LjI1LDMzOS4xMUMzMzYuMzYsMzM5LjMyIDMzNC45NSwzMzkuNzIgMzM0LjEyLDM0MC4wMEMzMzMuMzAsMzQwLjI5IDMzMC42MCwzNDEuMDMgMzI4LjEyLDM0MS42NEMzMTkuNzYsMzQzLjcyIDMxNC43NCwzNDcuMTYgMzE3LjkyLDM0OC42NEMzMTkuMDIsMzQ5LjE2IDMzMi4zNiwzNDkuMDYgMzM1LjE1LDM0OC41MkMzMzYuNzMsMzQ4LjIxIDMzOC43OSwzNDguMDAgMzQwLjI2LDM0OC4wMEMzNDEuNzAsMzQ4LjAwIDM0My43NiwzNDcuNzkgMzQ1LjI1LDM0Ny41MEMzNDYuOTIsMzQ3LjE3IDM0OC44MCwzNDcuMDAgMzUwLjc1LDM0Ny4wMEMzNTIuNzAsMzQ3LjAwIDM1NC41OCwzNDYuODMgMzU2LjI1LDM0Ni41MEMzNTcuOTIsMzQ2LjE3IDM1OS44MCwzNDYuMDAgMzYxLjc1LDM0Ni4wMEMzNjMuNzAsMzQ2LjAwIDM2NS41OCwzNDUuODMgMzY3LjI1LDM0NS41MEMzNjguNjUsMzQ1LjIyIDM3MC40NSwzNDUuMDAgMzcxLjI1LDM0NS4wMEMzNzIuMDUsMzQ1LjAwIDM3My44NSwzNDQuNzcgMzc1LjI1LDM0NC41MEMzNzcuNDYsMzQ0LjA2IDM3OC44MCwzNDQuMDAgMzg1Ljc1LDM0NC4wMEMzOTIuNzAsMzQ0LjAwIDM5NC4wNCwzNDMuOTQgMzk2LjI1LDM0My41MEMzOTkuMTgsMzQyLjkyIDQ0Mi41NywzNDIuNzEgNDQ0LjU2LDM0My4yNkM0NDcuMTgsMzQzLjk5IDQ0Ni43MCwzNDUuNDEgNDQyLjcwLDM0OC42N0M0NDEuMDUsMzUwLjAyIDQzOC45OCwzNTEuNzIgNDM4LjEwLDM1Mi40NUM0MzcuMjIsMzUzLjE3IDQzMy45NCwzNTUuNjkgNDMwLjgxLDM1OC4wNEM0MjcuNjgsMzYwLjM4IDQyNC43OSwzNjIuNjIgNDI0LjM4LDM2My4wMEM0MjMuOTYsMzYzLjM4IDQyMS45NSwzNjQuOTUgNDE5LjkwLDM2Ni41MEM0MTcuODUsMzY4LjA0IDQxNS40NywzNjkuODggNDE0LjYxLDM3MC41OUM0MTIuMTUsMzcyLjYyIDQwOS43OCwzNzQuNTEgNDA3Ljg4LDM3NS45N0M0MDYuOTIsMzc2LjcxIDQwNS4yOCwzNzguMTMgNDA0LjI1LDM3OS4xMkM0MDMuMjIsMzgwLjEwIDQwMS43MCwzODEuNDAgNDAwLjg4LDM4Mi4wMEM0MDAuMDUsMzgyLjU5IDM5OC4wOCwzODQuMzQgMzk2LjUwLDM4NS44OEMzOTQuOTIsMzg3LjQyIDM5Mi44NCwzODkuMjggMzkxLjg4LDM5MC4wMUMzOTAuOTEsMzkwLjc1IDM4Ni4wNywzOTUuMzEgMzgxLjEyLDQwMC4xNUMzNzYuMTgsNDA0Ljk5IDM3MC45NCw0MDkuOTYgMzY5LjUwLDQxMS4yMEMzNjUuOTQsNDE0LjI1IDMzOC4wMyw0NDIuMzEgMzM2Ljk5LDQ0My44OEMzMzYuNTQsNDQ0LjU2IDMzMy4wMCw0NDguMzMgMzI5LjEyLDQ1Mi4yNUMzMjUuMjUsNDU2LjE3IDMyMS41OSw0NjAuMDUgMzIwLjk5LDQ2MC44OEMzMjAuMzksNDYxLjcwIDMxOS4wNSw0NjMuMjcgMzE4LjAwLDQ2NC4zOEMzMTYuOTYsNDY1LjQ4IDMxNS43OCw0NjYuODIgMzE1LjM3LDQ2Ny4zOEMzMTQuOTcsNDY3LjkzIDMxMy45MCw0NjkuMjcgMzEyLjk4LDQ3MC4zOEMzMDcuNTAsNDc2Ljk2IDMwNy44NCw0NzkuNDIgMzE0LjA5LDQ3OC4zNloiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzQxM0U4QiIgc3Ryb2tlLXdpZHRoPSIyLjYwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPg==">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conferência de Frete · Takaara Hortifruti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --surface-app:#DEE9F4; --surface-card:#F4F7FB; --surface-sunken:#E7EEF7; --surface-hover:#EAF1F8;
+  --border-subtle:#DEE7F1; --border-default:#CFDAE8; --border-strong:#B4C4D6;
+  --green-50:#EFF9F1; --green-100:#DCF0E2; --green-600:#0E8F45; --green-700:#0A7238; --green-800:#0A5A2E;
+  --ink:#191C18; --body:#42473F; --faint:#7C827A;
+  --info-bg:#E1EBF9; --info-fg:#154A94; --info-soft:#EAF0FA;
+  --warn-bg:#FDF0D3; --warn-fg:#A06E00; --warn-line:#E8A100;
+  --bad-bg:#FBE3E1; --bad-fg:#8E1713; --ok-bg:#DCF0E2; --ok-fg:#0A7238;
+  --neu-bg:#E3EAF3; --neu-fg:#4A5768;
+  --ring:0 0 0 2px #F4F7FB,0 0 0 4px rgba(22,155,79,.55);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--surface-app);color:var(--body);font-family:'Urbanist','Inter','Segoe UI',Arial,sans-serif;font-size:14px}
+button,input,select{font-family:inherit}
+:focus-visible{outline:none;box-shadow:var(--ring)}
+.hidden{display:none!important}
+/* login */
+#login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.login-card{background:#F4F7FB;border:1px solid #D9E0EA;border-radius:22px;padding:28px;width:min(380px,calc(100% - 32px));box-shadow:0 18px 40px rgba(40,60,100,.18);text-align:center}
+.login-card .logo{width:160px;height:auto;display:block;margin:0 auto 4px}
+.login-card .fin{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0B6B36;font-weight:500}
+.login-card h2{font-size:28px;font-weight:500;color:#1B2430;margin:6px 0 18px}
+.login-card label{display:block;text-align:left;font-size:13px;font-weight:500;margin-bottom:6px;color:#1B2430}
+.login-card .campo{position:relative;margin-bottom:14px}
+.login-card .campo input{width:100%;height:46px;border:1px solid #CFD8E5;border-radius:12px;background:#F7F9FC;padding:0 44px 0 14px;font-size:14px;color:#1B2430}
+.login-card .campo input::placeholder{color:#7A8594}
+.login-card .olho{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;cursor:pointer;padding:4px;line-height:0}
+.login-card .err{text-align:left;margin-top:0}
+.login-card .btn-entrar{width:100%;height:46px;border:0;border-radius:12px;background:#0E8F45;color:#fff;font-weight:600;font-size:14px;cursor:pointer;margin-top:8px}
+.login-card .btn-entrar:hover{background:#0B7A3A}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green-700)}
+h1{font-size:28px;font-weight:500;color:var(--ink);margin:4px 0 6px;letter-spacing:-.01em}
+.muted{color:var(--faint)}
+label{display:block;font-size:13px;font-weight:500;color:var(--ink);margin:16px 0 6px}
+.input{width:100%;height:40px;border:1px solid var(--border-default);background:var(--surface-card);border-radius:10px;padding:0 12px;font-size:14px;color:var(--ink)}
+.btn{height:40px;border:1px solid var(--green-600);background:var(--green-600);color:#fff;border-radius:10px;padding:0 16px;font-weight:600;font-size:14px;cursor:pointer;transition:all .14s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{background:var(--green-700);border-color:var(--green-700)} .btn:active{transform:scale(.98)}
+.btn.sec{background:var(--surface-card);color:var(--green-700);border-color:var(--border-default)} .btn.sec:hover{background:var(--surface-hover);border-color:var(--border-strong)}
+.btn.sm{height:32px;padding:0 12px;font-size:13px}
+.err{color:var(--bad-fg);font-size:13px;margin-top:10px;min-height:18px}
+/* app */
+#app{max-width:1600px;margin:0 auto;padding:20px 24px 40px}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.top h1{margin:2px 0 0}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;background:transparent}
+.tab{height:34px;padding:0 16px;border-radius:999px;border:1px solid var(--border-default);background:var(--surface-sunken);color:var(--neu-fg);font-weight:600;font-size:13px;cursor:pointer}
+.tab.on{background:var(--green-600);border-color:var(--green-600);color:#fff;box-shadow:0 4px 12px rgba(14,143,69,.25)}
+.banner{border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:13px}
+.banner.warn{background:var(--warn-bg);color:var(--warn-fg)} .banner.info{background:var(--info-bg);color:var(--info-fg)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:12px}
+.card{background:var(--surface-card);border:1px solid var(--border-subtle);border-radius:16px;padding:14px 16px}
+.kpi small{display:block;color:var(--faint);font-size:12px}
+.kpi b{display:block;font-size:24px;font-weight:600;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi i{font-style:normal;font-size:12px;color:var(--faint)}
+.band{background:var(--green-600);color:#fff;border-radius:12px 12px 0 0;padding:9px 16px;display:flex;justify-content:space-between;font-weight:600;font-size:15px}
+.wrap{overflow:auto;border:1px solid var(--border-subtle);border-top:none;border-radius:0 0 12px 12px;background:var(--surface-card)}
+table{border-collapse:collapse;width:100%;min-width:1100px}
+th{position:sticky;top:0;background:var(--surface-sunken);color:var(--ink);font-weight:600;font-size:11px;padding:8px 5px;border-bottom:1px solid var(--border-default);text-align:center;line-height:1.2;white-space:nowrap}
+th.g{background:var(--green-100);color:var(--green-800)} th.u{background:var(--info-bg);color:var(--info-fg)} th.n2{background:var(--neu-bg);color:var(--neu-fg)} th.a{background:var(--warn-bg);color:var(--warn-fg)}
+td{padding:6px 6px;border-bottom:1px solid var(--border-subtle);text-align:center;font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.l{text-align:left;white-space:normal;min-width:190px;max-width:260px} td.n{text-align:right}
+td.val,td.tak{background:var(--green-50);color:var(--green-800);font-weight:600} td.gry{background:var(--neu-bg);color:var(--neu-fg)} td.blu{background:var(--info-soft);color:var(--info-fg)} td.blu2{background:var(--info-bg);color:var(--info-fg);font-weight:600}
+tr.grp td{background:var(--green-100);color:var(--green-800);font-weight:600;text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px}
+tr.tot td{background:var(--surface-sunken);color:var(--ink);font-weight:600;border-top:2px solid var(--green-600)}
+tr:not(.grp):not(.tot):hover td{filter:brightness(.97)}
+.b{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:600;white-space:nowrap}
+.b.ok{background:var(--ok-bg);color:var(--ok-fg)} .b.warn{background:var(--warn-bg);color:var(--warn-fg)} .b.bad{background:var(--bad-bg);color:var(--bad-fg)} .b.neu{background:var(--neu-bg);color:var(--neu-fg)} .b.info{background:var(--info-bg);color:var(--info-fg)}
+td input.f,td select.f{height:30px;border-radius:8px;border:1.5px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-fg);font-weight:600;font-size:12.5px;padding:0 8px}
+td input.f{width:92px;text-align:right} td select.f{border-color:var(--info-fg);background:var(--info-bg);color:var(--info-fg)}
+td input.f:disabled,td select.f:disabled{border-color:var(--border-default);background:var(--surface-sunken);color:var(--faint)}
+.sbtn{height:24px;padding:0 8px;border-radius:7px;border:1px solid var(--border-default);background:var(--surface-card);color:var(--neu-fg);font-size:11px;cursor:pointer;margin-left:4px}
+.sbtn:hover{background:var(--surface-hover)}
+.sbtn.pri{background:var(--green-600);border-color:var(--green-600);color:#fff;font-weight:600}
+.note{font-size:12px;color:var(--faint);margin-top:8px}
+.legend span{margin-right:10px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.empty{padding:40px;text-align:center;color:var(--faint)}
+/* impressão */
+.print-title{display:none}
+@page{size:A4 landscape;margin:8mm}
+@media print{
+  html,body{background:#fff}
+  #app{padding:0;max-width:none}
+  .top .bar,.tabs,.toolbar,.banner,.note .no-print,.sbtn,#toast{display:none!important}
+  .top{margin-bottom:4px} .top h1{font-size:18px}
+  .kpis{display:none}
+  .wrap{overflow:visible;border:none}
+  table{min-width:0;font-size:9px} th,td{padding:2px 3px;font-size:8.5px}
+  td input.f,td select.f{border:none;background:transparent;height:auto;padding:0;font-size:8.5px;width:auto;appearance:none;-webkit-appearance:none;color:inherit}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  th{position:static}
+  .band{border-radius:0}
+}
+#toast{position:fixed;right:20px;bottom:20px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .22s}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<div id="login">
+  <form class="login-card" id="loginForm">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="170.0 196.0 718.0 578.0">
+<title>Takaara Hortifruti</title>
+<defs><radialGradient id="gLogo" gradientUnits="userSpaceOnUse" cx="508.2" cy="284.4" r="302.8">
+<stop offset="0" stop-color="#F0362B"/><stop offset="0.28" stop-color="#D52A20"/><stop offset="0.62" stop-color="#A31E15"/><stop offset="1" stop-color="#8C1A12"/></radialGradient></defs>
+<circle cx="529" cy="409" r="173" fill="url(#gLogo)"/>
+<path d="M314.09,478.36C315.35,478.15 317.61,477.76 319.12,477.49C320.64,477.22 322.29,477.00 322.79,477.00C323.30,477.00 324.85,476.77 326.25,476.50C327.65,476.23 329.67,476.00 330.75,476.00C331.83,476.00 333.85,475.77 335.25,475.50C336.65,475.23 338.22,475.00 338.75,475.00C339.28,475.00 340.85,474.77 342.25,474.50C343.65,474.23 345.71,474.00 346.83,474.00C347.96,473.99 349.66,473.82 350.62,473.62C351.59,473.42 353.30,473.13 354.43,472.99C362.44,472.00 368.15,467.84 379.01,455.12C382.71,450.79 401.90,431.58 404.12,429.99C404.95,429.40 407.88,426.71 410.62,424.00C413.38,421.29 416.30,418.59 417.12,417.99C417.95,417.39 419.52,416.05 420.62,415.00C421.73,413.95 423.30,412.60 424.12,412.00C424.95,411.39 426.30,410.27 427.12,409.50C427.95,408.73 429.30,407.61 430.12,407.00C430.95,406.40 432.24,405.32 433.00,404.62C433.76,403.91 435.16,402.73 436.12,402.00C437.09,401.28 438.21,400.37 438.62,399.99C439.04,399.62 441.06,398.05 443.12,396.50C445.19,394.95 447.21,393.38 447.62,393.00C448.74,391.98 453.34,388.53 455.62,387.01C456.73,386.27 458.30,385.14 459.12,384.50C461.01,383.02 483.43,368.07 486.12,366.49C489.12,364.73 491.95,363.04 493.62,361.99C494.45,361.48 496.59,360.30 498.38,359.36C500.16,358.43 502.12,357.33 502.73,356.92C504.27,355.87 523.21,346.41 525.57,345.50C526.65,345.09 528.50,344.31 529.70,343.77C532.16,342.66 535.95,341.03 540.38,339.20C546.95,336.48 569.49,329.16 576.25,327.54C587.83,324.78 590.45,324.22 592.68,324.00C593.89,323.89 595.83,323.62 597.00,323.40C598.17,323.19 600.53,322.78 602.25,322.50C603.97,322.21 606.61,321.76 608.12,321.49C609.64,321.22 611.27,321.00 611.75,321.00C612.23,321.00 613.86,320.78 615.38,320.51C616.89,320.24 619.53,319.79 621.25,319.50C622.97,319.21 625.61,318.76 627.12,318.49C628.64,318.22 630.33,318.00 630.88,318.00C631.42,317.99 632.89,317.78 634.12,317.53C635.36,317.27 636.90,316.98 637.54,316.89C641.99,316.26 640.05,313.04 634.73,312.23C633.71,312.07 631.71,311.73 630.29,311.47C628.86,311.21 627.04,311.00 626.24,311.00C625.44,311.00 623.65,310.77 622.25,310.50C620.58,310.17 618.70,310.00 616.75,310.00C614.80,310.00 612.92,309.83 611.25,309.50C609.02,309.06 607.70,309.00 600.25,309.00C592.80,309.00 591.48,308.94 589.25,308.50C586.80,308.02 585.70,308.00 557.00,308.00C528.30,308.00 527.20,308.02 524.75,308.50C522.56,308.93 521.20,309.00 514.75,309.00C508.30,309.00 506.94,309.07 504.75,309.50C503.08,309.83 501.20,310.00 499.25,310.00C497.30,310.00 495.42,310.17 493.75,310.50C491.95,310.85 490.20,311.00 487.75,311.00C485.30,311.00 483.55,311.15 481.75,311.50C480.26,311.79 478.20,312.00 476.75,312.00C475.30,312.00 473.24,312.21 471.75,312.50C470.35,312.77 468.55,313.00 467.75,313.00C466.95,313.00 465.15,313.23 463.75,313.50C462.35,313.77 460.55,314.00 459.75,314.00C458.95,314.00 457.15,314.23 455.75,314.50C454.35,314.77 452.78,315.00 452.25,315.00C451.72,315.00 450.15,315.23 448.75,315.50C447.35,315.77 445.78,316.00 445.25,316.00C444.72,316.00 443.15,316.23 441.75,316.50C440.35,316.77 438.80,317.00 438.29,317.00C437.79,317.00 435.01,317.44 432.12,317.99C429.24,318.54 425.47,319.22 423.75,319.50C422.03,319.79 418.15,320.47 415.12,321.02C412.10,321.57 408.33,322.25 406.75,322.54C404.08,323.01 400.91,323.70 391.38,325.89C389.31,326.36 385.60,327.14 383.13,327.63C380.66,328.11 377.79,328.78 376.74,329.11C375.69,329.44 373.89,329.84 372.73,330.00C370.57,330.30 353.76,334.40 351.75,335.12C351.13,335.35 348.82,335.97 346.62,336.52C344.43,337.06 341.78,337.78 340.75,338.12C339.72,338.46 338.14,338.91 337.25,339.11C336.36,339.32 334.95,339.72 334.12,340.00C333.30,340.29 330.60,341.03 328.12,341.64C319.76,343.72 314.74,347.16 317.92,348.64C319.02,349.16 332.36,349.06 335.15,348.52C336.73,348.21 338.79,348.00 340.26,348.00C341.70,348.00 343.76,347.79 345.25,347.50C346.92,347.17 348.80,347.00 350.75,347.00C352.70,347.00 354.58,346.83 356.25,346.50C357.92,346.17 359.80,346.00 361.75,346.00C363.70,346.00 365.58,345.83 367.25,345.50C368.65,345.22 370.45,345.00 371.25,345.00C372.05,345.00 373.85,344.77 375.25,344.50C377.46,344.06 378.80,344.00 385.75,344.00C392.70,344.00 394.04,343.94 396.25,343.50C399.18,342.92 442.57,342.71 444.56,343.26C447.18,343.99 446.70,345.41 442.70,348.67C441.05,350.02 438.98,351.72 438.10,352.45C437.22,353.17 433.94,355.69 430.81,358.04C427.68,360.38 424.79,362.62 424.38,363.00C423.96,363.38 421.95,364.95 419.90,366.50C417.85,368.04 415.47,369.88 414.61,370.59C412.15,372.62 409.78,374.51 407.88,375.97C406.92,376.71 405.28,378.13 404.25,379.12C403.22,380.10 401.70,381.40 400.88,382.00C400.05,382.59 398.08,384.34 396.50,385.88C394.92,387.42 392.84,389.28 391.88,390.01C390.91,390.75 386.07,395.31 381.12,400.15C376.18,404.99 370.94,409.96 369.50,411.20C365.94,414.25 338.03,442.31 336.99,443.88C336.54,444.56 333.00,448.33 329.12,452.25C325.25,456.17 321.59,460.05 320.99,460.88C320.39,461.70 319.05,463.27 318.00,464.38C316.96,465.48 315.78,466.82 315.37,467.38C314.97,467.93 313.90,469.27 312.98,470.38C307.50,476.96 307.84,479.42 314.09,478.36Z" fill="#fff" stroke="#413E8B" stroke-width="2.60" stroke-linejoin="round"/>
+<path d="M222.4 695 235.16 631.47H210L213.74 613.1H287.1L283.36 631.47H258.32L245.57 695ZM275.03 695 327.57 613.1H350.38L370.15 695H347.1L332.48 624.1H341.61L299.49 695ZM297.96 679.09 307.32 662.01H347.34L349.91 679.09ZM406.75 677.22 410.15 650.77 451.8 613.1H479.06L436.36 651.24L420.91 664.46ZM382.3 695 398.68 613.1H421.5L405.12 695ZM438.58 695 416.93 661.19 433.78 645.63 464.44 695ZM465.94 695 518.47 613.1H541.29L561.06 695H538.01L523.38 624.1H532.51L490.39 695ZM488.87 679.09 498.23 662.01H538.24L540.82 679.09ZM563.38 695 615.91 613.1H638.73L658.5 695H635.45L620.83 624.1H629.95L587.83 695ZM586.31 679.09 595.67 662.01H635.68L638.26 679.09ZM670.65 695 687.03 613.1H722.01Q737.81 613.1 746.41 620Q755 626.91 755 639.19Q755 649.49 750.03 657.15Q745.06 664.81 735.93 669.03Q726.81 673.24 714.41 673.24H687.85L700.13 663.29L693.81 695ZM722.01 695 705.28 665.16H729.26L746.23 695ZM699.55 665.98 691.47 655.34H715.46Q723.18 655.34 727.39 651.71Q731.6 648.08 731.6 641.41Q731.6 636.27 728.21 633.81Q724.82 631.35 718.73 631.35H696.39L708.79 620.35ZM752.88 695 805.41 613.1H828.23L848 695H824.95L810.33 624.1H819.45L777.33 695ZM775.81 679.09 785.17 662.01H825.19L827.76 679.09Z" fill="#413E8B"/>
+<path d="M226.69 709.8H229.29L225.65 728H223.05ZM212.6 728H210L213.64 709.8H216.24ZM224.92 719.89H214L214.45 717.63H225.37ZM258.31 728.21Q255.61 728.21 253.68 727.25Q251.76 726.28 250.76 724.56Q249.76 722.83 249.76 720.54Q249.76 718.28 250.54 716.29Q251.32 714.3 252.77 712.79Q254.23 711.28 256.26 710.44Q258.29 709.59 260.81 709.59Q263.54 709.59 265.46 710.55Q267.39 711.52 268.39 713.25Q269.39 714.97 269.39 717.26Q269.39 719.52 268.61 721.51Q267.83 723.5 266.37 725.01Q264.92 726.52 262.88 727.36Q260.83 728.21 258.31 728.21ZM258.55 725.89Q260.42 725.89 261.95 725.23Q263.49 724.57 264.55 723.38Q265.62 722.2 266.19 720.67Q266.76 719.13 266.76 717.42Q266.76 715.78 266.06 714.54Q265.36 713.31 263.98 712.61Q262.6 711.91 260.6 711.91Q258.7 711.91 257.18 712.57Q255.66 713.23 254.58 714.41Q253.5 715.6 252.93 717.13Q252.36 718.67 252.36 720.38Q252.36 722.02 253.07 723.25Q253.79 724.49 255.15 725.19Q256.52 725.89 258.55 725.89ZM289.83 728 293.47 709.8H300.25Q303.45 709.8 305.21 711.2Q306.96 712.61 306.96 715.13Q306.96 717.42 305.94 719.06Q304.91 720.69 302.98 721.57Q301.06 722.44 298.41 722.44H292.45L293.78 721.24L292.45 728ZM302.07 728 298.33 721.4H301.11L304.83 728ZM293.73 721.53 292.84 720.23H298.49Q301.27 720.23 302.81 718.99Q304.36 717.76 304.36 715.36Q304.36 713.73 303.24 712.89Q302.13 712.06 300.02 712.06H294.56L295.89 710.74ZM330.78 728 333.95 712.06H327.74L328.18 709.8H343.24L342.77 712.06H336.55L333.36 728ZM360.87 728 364.51 709.8H367.11L363.47 728ZM391.66 718.41H401.02L400.57 720.64H391.19ZM389.97 728H387.37L391.01 709.8H403.85L403.41 712.06H393.14ZM422.31 728 425.95 709.8H432.74Q435.94 709.8 437.69 711.2Q439.45 712.61 439.45 715.13Q439.45 717.42 438.42 719.06Q437.39 720.69 435.47 721.57Q433.55 722.44 430.89 722.44H424.94L426.27 721.24L424.94 728ZM434.56 728 430.82 721.4H433.6L437.32 728ZM426.21 721.53 425.33 720.23H430.97Q433.75 720.23 435.3 718.99Q436.85 717.76 436.85 715.36Q436.85 713.73 435.73 712.89Q434.61 712.06 432.51 712.06H427.05L428.37 710.74ZM467.4 728.21Q464.91 728.21 463.25 727.22Q461.6 726.23 460.95 724.42Q460.3 722.62 460.8 720.15L462.85 709.8H465.43L463.37 720.12Q462.8 722.98 463.94 724.44Q465.09 725.89 467.66 725.89Q470.08 725.89 471.56 724.5Q473.04 723.11 473.62 720.1L475.7 709.8H478.22L476.14 720.28Q475.33 724.26 473.15 726.23Q470.96 728.21 467.4 728.21ZM501.67 728 504.85 712.06H498.63L499.07 709.8H514.13L513.66 712.06H507.45L504.25 728ZM531.76 728 535.4 709.8H538L534.36 728Z" fill="#2BD900"/>
+</svg>
+    <div class="fin">Conferência de Frete</div>
+    <h2>Acesso restrito</h2>
+    <label for="pw">Senha</label>
+    <div class="campo">
+      <input id="pw" type="password" placeholder="Digite a senha" autocomplete="current-password" autofocus>
+      <button type="button" class="olho" aria-label="Mostrar senha" onclick="verSenha(this)">
+        <svg width="22" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b6675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/><line class="risco" x1="3" y1="3" x2="21" y2="21" style="display:none"/></svg>
+      </button>
+    </div>
+    <div class="err" id="loginErr"></div>
+    <button class="btn-entrar" type="submit">Entrar</button>
+  </form>
+</div>
+
+<div id="app" class="hidden">
+  <div class="top">
+    <div>
+      <div class="eyebrow">Takaara Hortifruti · Faturamento</div>
+      <h1 id="pageTitle">Conferência de Frete</h1>
+    </div>
+    <div class="bar">
+      <label for="dia" style="margin:0">Data</label>
+      <select class="input" id="dia" style="width:150px"></select>
+      <button class="btn sec" id="btnSair">Sair</button>
+    </div>
+  </div>
+  <div id="modoBanner"></div>
+  <div class="toolbar">
+    <div class="tabs" id="tabs">
+      <button class="tab on" data-tab="conf">Conferência</button>
+      <button class="tab" data-tab="dia">Frete do dia</button>
+      <button class="tab" data-tab="ito">Frete ITO</button>
+    </div>
+    <div class="bar">
+      <button class="btn sec" id="btnImprimir">Imprimir</button>
+      <button class="btn hidden" id="btnExcel">Excel</button>
+    </div>
+  </div>
+  <div id="view"></div>
+</div>
+<div id="toast"></div>
+
+<script src="dados_frete.js"></script>
+<script>
+/* =========================================================
+   CONFIGURAÇÃO
+   - SENHA_HASH: SHA-256 da senha única do Faturamento (veja o LEIA-ME)
+   - FIREBASE_URL: URL do Realtime Database (ex.: https://planilha-takaara-default-rtdb.firebaseio.com)
+     Em branco = modo teste (dados só neste navegador).
+   ========================================================= */
+const CONFIG = {
+  SENHA_HASH: "",
+  FIREBASE_URL: "https://planilha-takaara-default-rtdb.firebaseio.com",
+  FIREBASE_RAIZ: "conferencia_frete",
+  API_KEY: "AIzaSyDRXb6MVq3uS5_8xS-y15kLr_2B5CJeAwY",                       // Chave de API da Web (Configurações do projeto > Geral)
+  EMAIL: "faturamento@takaara.com.br",  // usuário criado no Firebase Authentication
+  ATUALIZAR_A_CADA_SEGUNDOS: 20
+};
+
+/* ---------- utilidades ---------- */
+const $=s=>document.querySelector(s);
+const f2=v=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const f0=v=>Number(v).toLocaleString('pt-BR',{maximumFractionDigits:0});
+const pct=v=>f2(v)+'%';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>e.classList.remove('on'),2400)}
+function dataBR(iso){const [y,m,d]=iso.split('-');return `${d}/${m}/${y}`}
+const SEMANA=['DOMINGO','SEGUNDA-FEIRA','TERÇA-FEIRA','QUARTA-FEIRA','QUINTA-FEIRA','SEXTA-FEIRA','SÁBADO'];
+function diaSemana(iso){const [y,m,d]=iso.split('-').map(Number);return SEMANA[new Date(y,m-1,d).getDay()]}
+
+/* SHA-256 compacto */
+function sha256(ascii){
+  function rr(v,a){return (v>>>a)|(v<<(32-a))}
+  const m=Math.pow,mw=m(2,32);let result='';
+  const words=[],asciiBitLength=ascii.length*8;
+  let hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[],pc=k.length;
+  const isC={};
+  for(let c=2;pc<64;c++){if(!isC[c]){for(let i=0;i<313;i+=c)isC[i]=c;hash[pc]=(m(c,.5)*mw)|0;k[pc++]=(m(c,1/3)*mw)|0}}
+  ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';
+  for(let i=0;i<ascii.length;i++){const j=ascii.charCodeAt(i);if(j>>8)return;words[i>>2]|=j<<((3-i)%4)*8}
+  words[words.length]=((asciiBitLength/mw)|0);words[words.length]=(asciiBitLength);
+  for(let j=0;j<words.length;){
+    const w=words.slice(j,j+=16),oldHash=hash;hash=hash.slice(0,8);
+    for(let i=0;i<64;i++){
+      const w15=w[i-15],w2=w[i-2],a=hash[0],e=hash[4];
+      const t1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]+(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+      const t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+      hash=[(t1+t2)|0].concat(hash);hash[4]=(hash[4]+t1)|0;
+    }
+    for(let i=0;i<8;i++)hash[i]=(hash[i]+oldHash[i])|0;
+  }
+  for(let i=0;i<8;i++)for(let j=3;j+1;j--){const b=(hash[i]>>(j*8))&255;result+=((b<16)?0:'')+b.toString(16)}
+  sha256.h=sha256.k=null;return result;
+}
+
+/* ---------- dados do ERP criptografados (AES-256-GCM): decifra no navegador com a senha digitada no login ---------- */
+let PW=null;
+async function decifrar(env,senha){
+  const u=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0)),te=new TextEncoder();
+  const km=await crypto.subtle.importKey('raw',te.encode(senha),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u(env.salt),iterations:env.it,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u(env.iv),additionalData:te.encode('takaara-painel-v1')},key,u(env.ct));
+  const txt=await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  return JSON.parse(txt);
+}
+async function carregarDados(){
+  if(window.DADOS_FRETE_ENC){window.DADOS_FRETE=await decifrar(window.DADOS_FRETE_ENC,PW)}
+}
+function recarregarDados(){
+  const sc=document.createElement('script');sc.src='dados_frete.js?t='+Date.now();
+  sc.onload=async()=>{
+    try{
+      const antes=window.DADOS_FRETE&&window.DADOS_FRETE.geradoEm;
+      sc.remove();
+      if(window.DADOS_FRETE_ENC)window.DADOS_FRETE=await decifrar(window.DADOS_FRETE_ENC,PW);
+      if(window.DADOS_FRETE&&window.DADOS_FRETE.geradoEm!==antes){
+        trocarDia();const a=document.activeElement;if(!(a&&a.dataset&&a.dataset.f))render();
+      }
+    }catch(e){}
+  };
+  sc.onerror=()=>sc.remove();document.head.appendChild(sc);
+}
+
+/* ---------- login ---------- */
+function verSenha(b){var i=b.parentNode.querySelector('input'),v=i.type==='password';i.type=v?'text':'password';b.querySelector('.risco').style.display=v?'block':'none'}
+function logado(){if(window.DADOS_FRETE_ENC&&!PW)return false;try{return USA_AUTH?!!sessionStorage.getItem('frete_rt'):sessionStorage.getItem('frete_ok')==='1'}catch(e){return false}}
+$('#loginForm').addEventListener('submit',async e=>{
+  e.preventDefault();$('#loginErr').textContent='';
+  if(USA_AUTH){
+    try{await Auth.login($('#pw').value);PW=$('#pw').value;await iniciar()}
+    catch(err){const m=String(err.message||err);$('#loginErr').textContent=(/INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND/.test(m)?'Senha incorreta.':'Erro do Firebase: '+m)+' ('+CONFIG.EMAIL+')';$('#pw').select()}
+    return;
+  }
+  const h=sha256(unescape(encodeURIComponent($('#pw').value)));
+  if(h===CONFIG.SENHA_HASH){PW=$('#pw').value;try{sessionStorage.setItem('frete_ok','1')}catch(e){};iniciar()}
+  else{$('#loginErr').textContent='Senha incorreta.';$('#pw').select()}
+});
+$('#btnSair').addEventListener('click',()=>{Auth.sair();try{sessionStorage.removeItem('frete_ok')}catch(e){};location.reload()});
+
+/* ---------- armazenamento compartilhado (Firebase REST ou local) ---------- */
+const MODO_LOCAL=!CONFIG.FIREBASE_URL;
+const USA_AUTH=!!CONFIG.API_KEY;
+const Auth={
+  idToken:null,exp:0,
+  async _post(url,body,json){
+    const r=await fetch(url,{method:'POST',headers:{'Content-Type':json?'application/json':'application/x-www-form-urlencoded'},body});
+    const d=await r.json();if(!r.ok)throw new Error((d.error&&d.error.message)||('HTTP '+r.status));return d;
+  },
+  _guardar(idToken,refresh,exp){this.idToken=idToken;this.exp=Date.now()+(Number(exp)-120)*1000;try{sessionStorage.setItem('frete_rt',refresh)}catch(e){}},
+  async login(senha){
+    const d=await this._post('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key='+CONFIG.API_KEY,JSON.stringify({email:CONFIG.EMAIL,password:senha,returnSecureToken:true}),true);
+    this._guardar(d.idToken,d.refreshToken,d.expiresIn);
+  },
+  async token(){
+    if(this.idToken&&Date.now()<this.exp)return this.idToken;
+    let rt=null;try{rt=sessionStorage.getItem('frete_rt')}catch(e){}
+    if(!rt)throw new Error('Sessão expirada');
+    const d=await this._post('https://securetoken.googleapis.com/v1/token?key='+CONFIG.API_KEY,'grant_type=refresh_token&refresh_token='+encodeURIComponent(rt),false);
+    this._guardar(d.id_token,d.refresh_token,d.expires_in);return this.idToken;
+  },
+  sair(){this.idToken=null;try{sessionStorage.removeItem('frete_rt')}catch(e){}}
+};
+const Store={
+  async url(p){let u=CONFIG.FIREBASE_URL.replace(/\/$/,'')+'/'+CONFIG.FIREBASE_RAIZ+'/'+p+'.json';if(USA_AUTH)u+='?auth='+encodeURIComponent(await Auth.token());return u},
+  async ler(p){
+    if(MODO_LOCAL){try{return JSON.parse(localStorage.getItem('frete/'+p)||'null')}catch(e){return null}}
+    const r=await fetch(await this.url(p));if(!r.ok)throw new Error('Firebase '+r.status);return r.json();
+  },
+  async gravar(p,obj){
+    if(MODO_LOCAL){const cur=(await this.ler(p))||{};localStorage.setItem('frete/'+p,JSON.stringify(Object.assign(cur,obj)));return}
+    const r=await fetch(await this.url(p),{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)});
+    if(!r.ok)throw new Error('Firebase '+r.status);
+  }
+};
+
+/* ---------- estado ---------- */
+const GRUPOS=['SNFS','NFS','CTE','AT'];
+const GRUPO_NOME={SNFS:'SNFS · Sem NFS',NFS:'NFS · Com NFSE',CTE:'CTE · Com CTE',AT:'AT · Lojas Atacadão',SEM:'Sem grupo'};
+const state={tab:'conf',dia:null,cargas:[],salvo:{},grupoMot:{}};
+
+/* ---------- cálculos (mesmas fórmulas da planilha) ---------- */
+function calcular(c,s){
+  const junto=s.junto==='Sim';
+  const pito=junto?c.pito:0;
+  const pterc=Math.max(0,Number(s.pterc)||0);
+  const ptot=(c.pt||0)+pterc;
+  const fracIto=(junto&&ptot>0)?pito/ptot:0;
+  const ito2=c.frete*fracIto, itod=c.desc*fracIto;
+  const tak=c.frete-ito2, takd=c.desc-itod;
+  const takt=tak+takd, itot=ito2+itod;
+  const outro=Number(s.outro)||0;
+  return {junto,pito,ito2,itod,itot,tak,takd,takt,outro,pterc,pt:ptot,ptak:(c.ptak||0)+pterc,
+    p1:c.val>0?takt/c.val*100:0, p2:c.val>0?(takt-outro)/c.val*100:0};
+}
+function corPct(p){return p<=8?'ok':(p<=10?'warn':'bad')}
+function foto(c){return {val:c.val,pt:c.pt,pito:c.pito,ptak:c.ptak,frete:c.frete,desc:c.desc}}
+function fotoCompleta(c){return Object.assign({cod:c.cod,loc:c.loc,mot:c.mot,veic:c.veic},foto(c))}
+function mudouERP(c,s){
+  if(!s.conferido||!s.snap)return false;
+  const a=s.snap,b=foto(c);
+  return Object.keys(b).some(k=>Math.abs((a[k]||0)-(b[k]||0))>0.005);
+}
+function estadoCarga(c){
+  const s=Object.assign({},state.salvo[c.cod]||{});
+  if(!s.grupo)s.grupo=state.grupoMot[c.mot]||c.grp||'SEM';
+  if(!s.junto)s.junto=c.pito>0?'Sim':'Não';
+  if(s.outro==null)s.outro=0;
+  if(s.pterc==null)s.pterc=0;
+  s.alterado=mudouERP(c,s);
+  s.fechado=!!s.conferido&&!s.alterado;
+  return s;
+}
+function linhas(){
+  return state.cargas.map(c=>({c,s:estadoCarga(c)})).sort((a,b)=>{
+    const ga=GRUPOS.indexOf(a.s.grupo), gb=GRUPOS.indexOf(b.s.grupo);
+    return (ga<0?9:ga)-(gb<0?9:gb)||a.c.cod-b.c.cod;
+  });
+}
+
+/* ---------- renderização ---------- */
+function veiculoTxt(v){return esc(v)}
+function grpRow(prev,cur,n){return prev!==cur?`<tr class="grp"><td colspan="${n}">${GRUPO_NOME[cur]||cur}</td></tr>`:''}
+function totais(L){
+  const T={val:0,pt:0,pterc:0,pito:0,ptak:0,frete:0,desc:0,outro:0,itot:0,takt:0,tak:0,takd:0,ito2:0,itod:0,n:L.length};
+  L.forEach(({c,s})=>{const k=calcular(c,s);T.val+=c.val;T.pt+=k.pt;T.pterc+=k.pterc;T.pito+=k.pito;T.ptak+=k.ptak;T.frete+=c.frete;T.desc+=c.desc;T.outro+=k.outro;T.itot+=k.itot;T.takt+=k.takt;T.ito2+=k.ito2;T.itod+=k.itod;T.tak+=k.tak;T.takd+=k.takd});
+  T.p1=T.val?T.takt/T.val*100:0;T.p2=T.val?(T.takt-T.outro)/T.val*100:0;return T;
+}
+function cabecalhoFaixa(){return `<div class="band"><span>${dataBR(state.dia)}</span><span>${diaSemana(state.dia)}</span></div>`}
+
+function viewConf(){
+  const L=linhas();if(!L.length)return '<div class="card empty">Sem cargas nesta data.</div>';
+  const T=totais(L);const conf=L.filter(x=>x.s.fechado).length;
+  let rows='',prev=null;
+  L.forEach(({c,s})=>{
+    const k=calcular(c,s);
+    rows+=grpRow(prev,s.grupo,17);prev=s.grupo;
+    const dis=s.fechado?'disabled':'';
+    const optG=GRUPOS.concat(['SEM']).map(g=>`<option value="${g}" ${s.grupo===g?'selected':''}>${g==='SEM'?'—':g}</option>`).join('');
+    const optJ=['Não','Sim'].map(j=>`<option ${s.junto===j?'selected':''}>${j}</option>`).join('');
+    let sit;
+    if(s.alterado)sit=`<span class="b warn">ERP alterado</span><button class="sbtn pri" data-act="conferir" data-cod="${c.cod}">Conferir de novo</button>`;
+    else if(s.conferido)sit=`<span class="b ok">Conferido</span><button class="sbtn" data-act="reabrir" data-cod="${c.cod}">Reabrir</button>`;
+    else sit=`<span class="b neu">Pendente</span><button class="sbtn pri" data-act="conferir" data-cod="${c.cod}">Conferido</button>`;
+    rows+=`<tr><td>${c.cod}</td><td class="l">${esc(c.loc)}</td><td class="n val">R$ ${f2(c.val)}</td><td class="l" style="min-width:130px">${esc(c.mot)}</td><td>${veiculoTxt(c.veic)}</td>
+    <td><select class="f" data-f="grupo" data-cod="${c.cod}" ${dis}>${optG}</select></td>
+    <td><select class="f" data-f="junto" data-cod="${c.cod}" ${dis}>${optJ}</select></td>
+    <td class="n">${f0(k.pt)}</td><td class="n gry">${c.pito?f0(c.pito):''}</td><td class="n tak">${f0(k.ptak)}</td>
+    <td class="n"><input class="f" data-f="pterc" data-cod="${c.cod}" inputmode="decimal" value="${k.pterc?f0(k.pterc):''}" placeholder="0" ${dis}></td>
+    <td class="n blu">${f2(c.frete)}</td><td class="n blu">${c.desc?f2(c.desc):'-'}</td>
+    <td class="n"><input class="f" data-f="outro" data-cod="${c.cod}" inputmode="decimal" value="${k.outro?f2(k.outro):''}" placeholder="0,00" ${dis}></td>
+    <td class="n blu2">${f0(k.itot)}</td><td class="n blu2">${f2(k.takt)}</td><td style="min-width:190px">${sit}</td></tr>`;
+  });
+  rows+=`<tr class="tot"><td colspan="2" style="text-align:left">Total do dia</td><td class="n">R$ ${f2(T.val)}</td><td></td><td></td><td></td><td></td><td class="n">${f0(T.pt)}</td><td class="n">${f0(T.pito)}</td><td class="n">${f0(T.ptak)}</td><td class="n">${T.pterc?f0(T.pterc):''}</td><td class="n">${f2(T.frete)}</td><td class="n">${f2(T.desc)}</td><td class="n">${f2(T.outro)}</td><td class="n">${f0(T.itot)}</td><td class="n">${f2(T.takt)}</td><td>${conf} de ${T.n}</td></tr>`;
+  return `${cabecalhoFaixa()}<div class="wrap"><table><thead><tr><th>Cód.</th><th>Localidade</th><th class="g">VALOR</th><th>Motorista</th><th>Veículo</th><th class="a">Grupo</th><th class="a">Frete junto<br>com ITO?</th><th>PESO<br>TOTAL</th><th class="n2">PESO<br>ITO</th><th class="g">PESO<br>TAK</th><th class="a">PESO 3º<br>(digitar)</th><th class="u">FRETE<br>TOTAL</th><th class="u">VALOR<br>DESCARGA</th><th class="a">Outro Frete<br>(digitar)</th><th class="u">ITO<br>TOTAL</th><th class="u">TAKAARA<br>TOTAL</th><th>Situação</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="note">Pesos e valores vêm do ERP. Em PESO 3º digite o peso de outra pessoa que divide o frete: ele soma no Peso Total e no Peso TAK (o que ela paga você lança em Outro Frete). Cargas marcadas "Conferido" ficam travadas; use Reabrir para alterar. Se o ERP mudar valor, peso ou frete depois da conferência, a carga volta para pendente com o aviso "ERP alterado".</div>`;
+}
+
+function viewDia(){
+  const L=linhas();if(!L.length)return '<div class="card empty">Sem cargas nesta data.</div>';
+  const T=totais(L);const conf=L.filter(x=>x.s.fechado).length;
+  let rows='',prev=null;
+  L.forEach(({c,s})=>{
+    const k=calcular(c,s);rows+=grpRow(prev,s.grupo,17);prev=s.grupo;
+    rows+=`<tr><td>${c.cod}</td><td class="l">${esc(c.loc)}</td><td class="n val">${f2(c.val)}</td><td class="l" style="min-width:130px">${esc(c.mot)}</td><td>${veiculoTxt(c.veic)}</td><td class="n">${f0(k.pt)}</td><td class="n gry">${c.pito?f0(c.pito):''}</td><td class="n tak">${f0(k.ptak)}</td><td class="n blu">${f2(c.frete)}</td><td class="n blu">${c.desc?f2(c.desc):'-'}</td><td class="n" style="background:var(--warn-bg);color:var(--warn-fg);font-weight:600">${k.outro?f2(k.outro):''}</td><td class="n blu2">${f0(k.ito2)}</td><td class="n blu2">${f0(k.itod)}</td><td class="n blu2">${f0(k.itot)}</td><td class="n">${f0(k.tak)}</td><td class="n">${f0(k.takd)}</td><td class="n blu2">${f0(k.takt)}</td><td><span class="b ${corPct(k.p2)}">${pct(k.p2)}</span></td></tr>`;
+  });
+  rows+=`<tr class="tot"><td colspan="2" style="text-align:left">Total do dia (${T.n} cargas)</td><td class="n">${f2(T.val)}</td><td></td><td></td><td class="n">${f0(T.pt)}</td><td></td><td></td><td class="n">${f2(T.frete)}</td><td class="n">${f2(T.desc)}</td><td class="n">${f2(T.outro)}</td><td></td><td></td><td class="n">${f0(T.itot)}</td><td></td><td></td><td class="n">${f0(T.takt)}</td><td><span class="b ${corPct(T.p2)}">${pct(T.p2)}</span></td></tr>`;
+  const kp=`<div class="kpis"><div class="card kpi"><small>Total vendido</small><b>R$ ${f2(T.val)}</b><i>${T.n} cargas</i></div><div class="card kpi"><small>Frete TAKAARA total</small><b>R$ ${f2(T.takt)}</b><i>Outro Frete: R$ ${f2(T.outro)}</i></div><div class="card kpi"><small>% Percentual do dia</small><b>${pct(T.p2)}</b><i>ponderado, com Outro Frete descontado</i></div><div class="card kpi"><small>Conferidas</small><b>${conf} de ${T.n}</b><i>${T.n-conf} pendentes</i></div></div>`;
+  return `${kp}${cabecalhoFaixa()}<div class="wrap"><table><thead><tr><th>Cód.</th><th>Localidade</th><th class="g">VALOR</th><th>Motorista</th><th>Veíc.</th><th>PESO<br>TOTAL</th><th class="n2">PESO<br>ITO</th><th class="g">PESO<br>TAK</th><th class="u">FRETE<br>TOTAL</th><th class="u">VALOR<br>DESC.</th><th class="a">Outro<br>Frete</th><th class="u">ITO2</th><th class="u">ITO<br>DESC.</th><th class="u">ITO<br>TOTAL</th><th>TAKAARA</th><th>TAKAARA<br>DESC.</th><th class="u">TAKAARA<br>TOTAL</th><th>%<br>Percentual</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="note legend">Percentual: <span class="b ok">até 8,00%</span><span class="b warn">até 10,00%</span><span class="b bad">acima de 10,00%</span> Só aparecem cargas lançadas no ERP.</div>`;
+}
+
+function listaIto(){return linhas().filter(x=>x.s.junto==='Sim')}
+function viewIto(){
+  const L=listaIto();
+  if(!L.length)return '<div class="card empty">Nenhuma carga marcada como "Frete junto com ITO" nesta data.</div>';
+  let rows='';
+  L.forEach(({c,s})=>{const k=calcular(c,s);
+    rows+=`<tr><td class="l">${esc(c.loc)}</td><td class="n val">R$ ${f2(c.val)}</td><td class="l" style="min-width:130px">${esc(c.mot)}</td><td>${veiculoTxt(c.veic)}</td><td class="n">${f0(k.pt)}</td><td class="n gry">${f0(c.pito)}</td><td class="n tak">${f0(k.ptak)}</td><td class="n blu">R$ ${f2(c.frete)}</td><td class="n blu">${c.desc?'R$ '+f2(c.desc):'R$ -'}</td><td class="n blu2">${f0(k.ito2)}</td><td class="n blu2">${f0(k.itod)}</td><td class="n blu2">${f0(k.itot)}</td><td class="n">${f0(k.tak)}</td><td class="n">${f0(k.takd)}</td><td class="n blu2">${f0(k.takt)}</td><td><span class="b ${corPct(k.p2)}">${pct(k.p2)}</span></td></tr>`;});
+  const semPeso=L.filter(x=>!(x.c.pito>0));
+  const T=totais(L);
+  rows+=`<tr class="tot"><td style="text-align:left">Total (${T.n} cargas)</td><td class="n">R$ ${f2(T.val)}</td><td></td><td></td><td class="n">${f0(T.pt)}</td><td class="n">${f0(T.pito)}</td><td class="n">${f0(T.ptak)}</td><td class="n">R$ ${f2(T.frete)}</td><td class="n">R$ ${f2(T.desc)}</td><td></td><td></td><td class="n">${f0(T.itot)}</td><td></td><td></td><td class="n">${f0(T.takt)}</td><td><span class="b ${corPct(T.p2)}">${pct(T.p2)}</span></td></tr>`;
+  return `${cabecalhoFaixa()}<div class="wrap"><table><thead><tr><th>Localidade</th><th class="g">VALOR</th><th>Motorista</th><th>Veículo</th><th>PESO<br>TOTAL</th><th class="n2">PESO<br>ITO</th><th class="g">PESO<br>TAK</th><th class="u">FRETE<br>TOTAL</th><th class="u">VALOR<br>DESCARGA</th><th class="u">ITO2</th><th class="u">ITO<br>DESCARGA</th><th class="u">ITO<br>TOTAL</th><th>TAKAARA</th><th>TAKAARA<br>DESCARGA</th><th class="u">TAKAARA<br>TOTAL</th><th>Percentual</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="note">Cargas marcadas "Sim" em "Frete junto com ITO?" na Conferência. Use Imprimir ou Excel para enviar ao ITO.${semPeso.length?`<br><b>Atenção:</b> ${semPeso.length} carga(s) sem Peso ITO no ERP (${semPeso.map(x=>x.c.cod).join(', ')}): nada a ratear para o ITO nelas, o ITO fica em 0.`:''}</div>`;
+}
+
+function render(){
+  const tit={conf:'Conferência de Frete',dia:'Frete do dia',ito:'Frete ITO'};
+  $('#pageTitle').textContent=tit[state.tab];
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===state.tab));
+  $('#btnExcel').classList.toggle('hidden',state.tab!=='ito');
+  $('#view').innerHTML=state.tab==='conf'?viewConf():state.tab==='dia'?viewDia():viewIto();
+  document.title=`${tit[state.tab]} · ${dataBR(state.dia)} · Takaara Hortifruti`;
+}
+
+/* ---------- ações ---------- */
+function parseNum(t){t=String(t).trim().replace(/\./g,'').replace(',','.');const n=parseFloat(t);return isFinite(n)?n:0}
+async function salvar(cod,obj){
+  state.salvo[cod]=Object.assign(state.salvo[cod]||{},obj);
+  try{await Store.gravar(`dias/${state.dia}/${cod}`,obj)}catch(e){toast('Falha ao gravar: '+e.message)}
+}
+document.addEventListener('change',async e=>{
+  const t=e.target;if(!t.dataset||!t.dataset.f)return;
+  const cod=t.dataset.cod, c=state.cargas.find(x=>String(x.cod)===cod);
+  if(t.dataset.f==='outro'){const v=parseNum(t.value);await salvar(cod,{outro:v})}
+  else if(t.dataset.f==='pterc'){const v=Math.max(0,parseNum(t.value)||0);await salvar(cod,{pterc:v})}
+  else if(t.dataset.f==='junto'){await salvar(cod,{junto:t.value})}
+  else if(t.dataset.f==='grupo'){
+    await salvar(cod,{grupo:t.value});
+    if(c){state.grupoMot[c.mot]=t.value;try{await Store.gravar('grupo_motorista',{[btoa(unescape(encodeURIComponent(c.mot)))]:t.value})}catch(err){}}
+  }
+  render();
+});
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-act]');if(!b)return;
+  const cod=b.dataset.cod, c=state.cargas.find(x=>String(x.cod)===cod);
+  if(b.dataset.act==='conferir'){
+    const s=estadoCarga(c);await salvar(cod,{conferido:true,conferidoEm:new Date().toISOString(),grupo:s.grupo,junto:s.junto,outro:Number(s.outro)||0,pterc:Number(s.pterc)||0,snap:fotoCompleta(c)});toast('Carga '+cod+' conferida');
+  }else if(b.dataset.act==='reabrir'){
+    await salvar(cod,{conferido:false});toast('Carga '+cod+' reaberta');
+  }
+  render();
+});
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{state.tab=b.dataset.tab;render()}));
+$('#btnImprimir').addEventListener('click',()=>window.print());
+
+/* ---------- Excel (.xlsx gerado no navegador, sem bibliotecas) ---------- */
+function crc32(buf){let c,crc=0xFFFFFFFF;if(!crc32.t){crc32.t=[];for(let n=0;n<256;n++){c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;crc32.t[n]=c}}
+  for(let i=0;i<buf.length;i++)crc=crc32.t[(crc^buf[i])&255]^(crc>>>8);return(crc^0xFFFFFFFF)>>>0}
+function zipStore(files){
+  const enc=new TextEncoder(),parts=[],cd=[];let off=0;
+  const u16=v=>[v&255,(v>>8)&255],u32=v=>[v&255,(v>>8)&255,(v>>16)&255,(v>>24)&255];
+  files.forEach(f=>{
+    const name=enc.encode(f.name),data=enc.encode(f.data),crc=crc32(data);
+    const lh=[0x50,0x4b,3,4,...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0x21),...u32(crc),...u32(data.length),...u32(data.length),...u16(name.length),...u16(0)];
+    parts.push(new Uint8Array(lh),name,data);
+    cd.push([0x50,0x4b,1,2,...u16(20),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0x21),...u32(crc),...u32(data.length),...u32(data.length),...u16(name.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(off)],name);
+    off+=lh.length+name.length+data.length;
+  });
+  let cdSize=0;cd.forEach(x=>{parts.push(new Uint8Array(x[0]),x[1]);cdSize+=x[0].length+x[1].length});
+  parts.push(new Uint8Array([0x50,0x4b,5,6,0,0,0,0,...u16(files.length),...u16(files.length),...u32(cdSize),...u32(off),0,0]));
+  return new Blob(parts,{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function colLetra(i){let s='';i++;while(i>0){const m=(i-1)%26;s=String.fromCharCode(65+m)+s;i=Math.floor((i-1)/26)}return s}
+function xlsxBlob(titulo,cab,linhasX,widths){
+  const X=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  let sd='';
+  // linha 1: título
+  sd+=`<row r="1"><c r="A1" s="1" t="inlineStr"><is><t>${X(titulo)}</t></is></c></row>`;
+  sd+=`<row r="2">`+cab.map((h,i)=>`<c r="${colLetra(i)}2" s="2" t="inlineStr"><is><t>${X(h)}</t></is></c>`).join('')+`</row>`;
+  linhasX.forEach((ln,ri)=>{
+    const r=ri+3,tot=ln.tot;
+    sd+=`<row r="${r}">`+ln.v.map((v,i)=>{
+      const ref=colLetra(i)+r;
+      if(v===''||v==null)return `<c r="${ref}" s="${tot?5:0}"/>`;
+      if(typeof v==='number')return `<c r="${ref}" s="${tot?6:(ln.fmt&&ln.fmt[i]==='p'?4:3)}"><v>${v}</v></c>`;
+      return `<c r="${ref}" s="${tot?5:0}" t="inlineStr"><is><t>${X(v)}</t></is></c>`;
+    }).join('')+`</row>`;
+  });
+  const cols='<cols>'+widths.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('')+'</cols>';
+  const sheet=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="2" topLeftCell="A3" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>${cols}<sheetData>${sd}</sheetData><pageSetup orientation="landscape" fitToWidth="1"/></worksheet>`;
+  const styles=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="2"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="0.00&quot;%&quot;"/></numFmts><fonts count="4"><font><sz val="10"/><name val="Calibri"/></font><font><b/><sz val="14"/><color rgb="FF191C18"/><name val="Calibri"/></font><font><b/><sz val="10"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><b/><sz val="10"/><name val="Calibri"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0E8F45"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE7EEF7"/></patternFill></fill></fills><borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border><border><left style="thin"><color rgb="FFDEE7F1"/></left><right style="thin"><color rgb="FFDEE7F1"/></right><top style="thin"><color rgb="FFDEE7F1"/></top><bottom style="thin"><color rgb="FFDEE7F1"/></bottom><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="7"><xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="0" fontId="2" fillId="2" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf><xf numFmtId="164" fontId="0" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyBorder="1"/><xf numFmtId="165" fontId="3" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyBorder="1"/><xf numFmtId="0" fontId="3" fillId="3" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1"/><xf numFmtId="164" fontId="3" fillId="3" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1"/></cellXfs></styleSheet>`;
+  return zipStore([
+    {name:'[Content_Types].xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`},
+    {name:'_rels/.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
+    {name:'xl/workbook.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Frete ITO" sheetId="1" r:id="rId1"/></sheets></workbook>`},
+    {name:'xl/_rels/workbook.xml.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`},
+    {name:'xl/worksheets/sheet1.xml',data:sheet},
+    {name:'xl/styles.xml',data:styles}
+  ]);
+}
+$('#btnExcel').addEventListener('click',()=>{
+  const L=listaIto();if(!L.length){toast('Nenhuma carga marcada como junto com ITO');return}
+  const cab=['Localidade','VALOR','Motorista','Veículo','PESO TOTAL','PESO ITO','PESO TAK','FRETE TOTAL','VALOR DESCARGA','ITO2','ITO DESCARGA','ITO TOTAL','TAKAARA','TAKAARA DESCARGA','TAKAARA TOTAL','Percentual'];
+  const r2=v=>Math.round(v*100)/100;
+  const rows=L.map(({c,s})=>{const k=calcular(c,s);return {v:[c.loc,r2(c.val),c.mot,c.veic,k.pt,c.pito,k.ptak,r2(c.frete),r2(c.desc),r2(k.ito2),r2(k.itod),r2(k.itot),r2(k.tak),r2(k.takd),r2(k.takt),r2(k.p2)],fmt:{15:'p'}}});
+  const T=totais(L);
+  rows.push({tot:true,v:['Total ('+T.n+' cargas)',r2(T.val),'','',T.pt,T.pito,T.ptak,r2(T.frete),r2(T.desc),'','',r2(T.itot),'','',r2(T.takt),r2(T.p2)]});
+  const blob=xlsxBlob(`Frete ITO · ${dataBR(state.dia)} · ${diaSemana(state.dia)}`,cab,rows,[44,14,22,10,11,11,11,14,14,10,12,11,10,12,13,11]);
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`Frete_ITO_${dataBR(state.dia).replace(/\//g,'-')}.xlsx`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+});
+
+/* ---------- dados ---------- */
+async function carregarEstado(){
+  try{
+    state.salvo=(await Store.ler('dias/'+state.dia))||{};
+    const gm=(await Store.ler('grupo_motorista'))||{};
+    state.grupoMot={};Object.keys(gm).forEach(k=>{try{state.grupoMot[decodeURIComponent(escape(atob(k)))]=gm[k]}catch(e){}});
+  }catch(e){toast('Falha ao ler o Firebase: '+e.message)}
+}
+function trocarDia(){
+  state.cargas=(window.DADOS_FRETE?window.DADOS_FRETE.cargas:[]).filter(c=>c.data===state.dia);
+}
+async function atualizar(){await carregarEstado();
+  const ativo=document.activeElement;
+  if(ativo&&ativo.dataset&&ativo.dataset.f)return; // não atrapalha quem está digitando
+  render();
+}
+async function iniciar(){
+  try{await carregarDados()}catch(e){Auth.sair();$('#loginErr').textContent='Não consegui abrir os dados do ERP (senha diferente da usada para gerar o dados_frete.js).';return}
+  $('#login').classList.add('hidden');$('#app').classList.remove('hidden');
+  const D=window.DADOS_FRETE;
+  if(!D||!D.cargas||!D.cargas.length){$('#view').innerHTML='<div class="card empty">Sem dados do ERP. Verifique o arquivo dados_frete.js.</div>';return}
+  const dias=[...new Set(D.cargas.map(c=>c.data))].sort().reverse();
+  $('#dia').innerHTML=dias.map(d=>`<option value="${d}">${dataBR(d)}</option>`).join('');
+  state.dia=dias[0];trocarDia();
+  $('#dia').addEventListener('change',async e=>{state.dia=e.target.value;trocarDia();await carregarEstado();render()});
+  if(!MODO_LOCAL&&!USA_AUTH)$('#modoBanner').innerHTML='<div class="banner warn">Banco sem login: configure API_KEY para proteger com senha no Firebase.</div>';
+  if(MODO_LOCAL)$('#modoBanner').innerHTML='<div class="banner warn">Modo teste: os dados digitados ficam só neste navegador. Configure o Firebase (FIREBASE_URL) para compartilhar entre os computadores.</div>';
+  if(D.geradoEm)$('#modoBanner').innerHTML+=`<div class="banner info">Dados do ERP gerados em ${new Date(D.geradoEm).toLocaleString('pt-BR')}.</div>`;
+  await carregarEstado();render();
+  setInterval(recarregarDados,300000);
+  if(!MODO_LOCAL)setInterval(atualizar,CONFIG.ATUALIZAR_A_CADA_SEGUNDOS*1000);
+}
+if(logado())iniciar().catch(()=>{Auth.sair();$('#login').classList.remove('hidden');$('#app').classList.add('hidden')});
+</script>
+</body>
+</html>
